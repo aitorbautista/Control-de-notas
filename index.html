@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestor de notas</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">Notas</p>
+        <h1>Gestor de notas</h1>
+      </div>
+      <button id="createNoteBtn" class="button button-primary">Nueva nota</button>
+    </header>
+
+    <section class="notes-grid" id="notesGrid">
+      <!-- Las notas se insertan aquí -->
+    </section>
+  </main>
+
+  <template id="noteTemplate">
+    <article class="note-card">
+      <div class="note-header">
+        <span class="note-date"></span>
+        <button class="delete-btn" type="button" aria-label="Eliminar nota">×</button>
+      </div>
+      <textarea class="note-textarea" placeholder="Escribe tu nota..."></textarea>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
